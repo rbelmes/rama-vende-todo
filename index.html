@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rama vende todo</title>
+<meta name="claude:search" content="Página de venta de garage por mudanza: portada ilustrada con una bahía y una valija desbordada, y un catálogo de muebles y objetos usados con fotos, precios en pesos y estado. Cada artículo tiene botones para consultar o hacer una oferta por WhatsApp. Parecido a un aviso de clasificados o una tienda simple de segunda mano.">
+<meta name="description" content="Me mudo a San Sebastián y no me entra todo en la valija. Muebles y cosas lindas con precio de despedida. Retiro en Boedo.">
+<meta property="og:title" content="Rama vende todo · ¡Me mudo a San Sebastián!">
+<meta property="og:description" content="Me mudo a San Sebastián y no me entra todo en la valija. Muebles y cosas lindas con precio de despedida. Retiro en Boedo.">
+<meta property="og:image" content="https://rbelmes.github.io/rama-vende-todo/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rbelmes.github.io/rama-vende-todo/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1a24);--ink:light-dark(#10222d,#eef3f5);--mute:light-dark(#4c5f6a,#a9bac3);
+--sea:#0f4c6b;--sea2:#0b3a52;--sand:light-dark(#f3ead9,#16303e);--card:light-dark(#ffffff,#10252f);
+--line:light-dark(#dfe5e8,#24404e);--acc:#ff5a3c;--acc-ink:light-dark(#d23a1d,#ff7a5f);--ok:#1f9d55;--wa:#1aa358}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Archivo",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+
+/* barra */
+header{position:sticky;top:0;z-index:20;background:var(--sea2);color:#fff}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+.logo{font-weight:800;font-stretch:112%;text-decoration:none;font-size:18px;margin-right:auto}
+.logo span{color:var(--acc)}
+header nav{display:flex;gap:8px;align-items:center}
+header nav a{color:#fff;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px}
+header nav a.wa{background:var(--wa)}
+@media(max-width:520px){header nav a.cat{display:none}}
+
+/* portada */
+.hero{background:var(--sea);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(16px,4vw,56px);align-items:center;padding-block:clamp(32px,6vw,80px)}
+.hero h1{font-size:clamp(36px,5.4vw,66px);line-height:1.04;font-weight:900;font-stretch:104%;overflow-wrap:break-word;margin:0 0 18px;letter-spacing:-.01em}
+.hero p.lead{font-size:clamp(18px,2.1vw,22px);line-height:1.45;max-width:30ch;margin:0 0 28px;color:#e3eef3}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;font-size:19px;padding:16px 28px;border-radius:999px;box-shadow:0 6px 0 #b8331a}
+.cta:active{transform:translateY(3px);box-shadow:0 3px 0 #b8331a}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:28px 0 0;padding:0;list-style:none;color:#cfe1ea;font-size:15px}
+.facts b{color:#fff}
+.hero svg{width:100%;height:auto;max-height:62vh}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:40vh;order:-1;margin:-8px 0 -4px}}
+
+/* cómo comprar */
+.how{background:var(--sand)}
+.how .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-block:28px}
+.how div{display:flex;gap:12px;align-items:flex-start}
+.how i{font-style:normal;flex:none;width:36px;height:36px;border-radius:50%;background:var(--sea);color:#fff;display:grid;place-items:center;font-weight:800}
+.how b{display:block}
+.how span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.how .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* catálogo */
+#catalogo{padding-block:clamp(32px,5vw,64px)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:20px}
+.head h2{font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:900;font-stretch:112%;margin:0}
+.head p{margin:4px 0 0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chips button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-weight:600}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 6px;font-weight:600;cursor:pointer}
+.chips input{width:20px;height:20px;accent-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:24px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.gal{position:relative;background:light-dark(#eef1f2,#0c1f29)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:1/1}
+.track::-webkit-scrollbar{display:none}
+.track button{flex:0 0 100%;scroll-snap-align:start;padding:0;border:0;background:none;position:relative}
+.track img{width:100%;height:100%;object-fit:contain}
+.track small{position:absolute;left:10px;bottom:10px;right:10px;background:rgba(0,0,0,.66);color:#fff;font-size:13px;padding:4px 10px;border-radius:8px;text-align:left}
+.arr{position:absolute;top:50%;translate:0 -50%;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#10222d;font-size:22px;line-height:1;display:grid;place-items:center}
+.arr.p{left:8px}.arr.n{right:8px}
+.cnt{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:2px 9px;border-radius:999px}
+.badge{position:absolute;top:10px;left:10px;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--ok);color:#fff}
+.badge.Reservado{background:#e8a200;color:#1b1300}
+.badge.Vendido{background:#222;color:#fff}
+.body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cat{font-size:13px;color:var(--mute);font-weight:600}
+.card h3{font-size:20px;line-height:1.2;margin:0;font-weight:800}
+.price{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.price strong{font-size:30px;font-weight:900;font-stretch:110%;line-height:1}
+.reg{font-size:13px;font-weight:700;color:var(--acc-ink);border:1.5px solid currentColor;border-radius:999px;padding:3px 10px}
+.card p{margin:0}
+.ojo{font-size:15px;background:light-dark(#fff3ef,#2b1f1d);border-radius:10px;padding:8px 12px}
+.ojo b{color:var(--acc-ink)}
+dl{margin:0;font-size:15px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;color:var(--mute)}
+dt{font-weight:700;color:var(--ink)}dd{margin:0}
+.btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:auto;padding-top:6px}
+.btns a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 10px;border-radius:12px;font-weight:800;text-decoration:none;line-height:1.15}
+.btns .buy{background:var(--wa);color:#fff}
+.btns .off{border:2px solid var(--acc-ink);color:var(--acc-ink)}
+.note{font-size:14px;color:var(--mute)}
+.card.Vendido .track{filter:grayscale(1);opacity:.55}
+.card.Vendido h3,.card.Vendido .price strong{text-decoration:line-through;text-decoration-thickness:2px}
+.empty{padding:40px 0;color:var(--mute)}
+
+footer{background:var(--sea2);color:#dbe8ee}
+footer .wrap{padding-block:40px;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer h2{color:#fff;margin:0 0 4px;font-size:clamp(26px,3vw,34px);font-weight:900;font-stretch:112%;line-height:1.1}
+footer p{margin:0}
+footer .cta{background:var(--wa);box-shadow:0 6px 0 #0f6e3a}
+
+/* visor */
+dialog{border:0;padding:0;background:#000;color:#fff;width:100vw;height:100%;max-width:none;max-height:none;margin:0}
+dialog::backdrop{background:#000}
+dialog figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:56px 8px 12px}
+dialog img{width:100%;height:100%;object-fit:contain}
+dialog figcaption{text-align:center;padding:10px 60px;font-size:15px}
+dialog .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#000;font-size:24px}
+dialog .arr{background:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Rama<span>·</span>vende<span>·</span>todo</a>
+    <nav>
+      <a class="cat" href="#catalogo">Catálogo</a>
+      <a class="wa" id="waTop" href="https://wa.me/5491160103212" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>¡Me mudo a San Sebastián!</h1>
+      <p class="lead">Me mudo a San Sebastián y no me entra todo en la valija. Muebles y cosas lindas con precio de despedida.</p>
+      <a class="cta" href="#catalogo">Ver lo que vendo ↓</a>
+      <ul class="facts">
+        <li>Retiro en <b>Boedo</b></li>
+        <li>Todo se va antes de <b>fines de enero</b></li>
+        <li id="dias"></li>
+      </ul>
+    </div>
+    <svg viewBox="0 0 600 460" role="img" aria-label="Ilustración: una valija abierta y desbordada de muebles frente a una bahía con una isla y montes">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf9e"/><stop offset="1" stop-color="#ff9b7a"/></linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f86a8"/><stop offset="1" stop-color="#145a7a"/></linearGradient>
+        <clipPath id="frame"><rect x="20" y="10" width="560" height="440" rx="36"/></clipPath>
+      </defs>
+      <g clip-path="url(#frame)">
+        <rect x="0" y="0" width="600" height="460" fill="url(#sky)"/>
+        <circle cx="430" cy="150" r="46" fill="#fff1d6"/>
+        <!-- montes -->
+        <path d="M0 230 C60 150 130 140 200 205 L200 260 L0 260Z" fill="#7aa6a0"/>
+        <path d="M600 215 C540 140 470 150 400 210 L400 260 L600 260Z" fill="#6d9a95"/>
+        <path d="M0 238 C50 190 100 186 150 222 L150 262 L0 262Z" fill="#5d8a84"/>
+        <!-- faro en el monte -->
+        <rect x="88" y="168" width="10" height="22" fill="#f5efe4"/><rect x="86" y="164" width="14" height="6" fill="#d9573e"/>
+        <!-- isla -->
+        <path d="M255 245 C275 215 330 212 350 245Z" fill="#4f7e78"/>
+        <!-- mar -->
+        <rect x="0" y="242" width="600" height="120" fill="url(#sea)"/>
+        <path d="M40 280h70M160 300h90M330 278h80M450 300h90M90 330h60M380 334h70" stroke="#bfe4ef" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+        <!-- velero -->
+        <path d="M470 262 l0 -46 l30 40Z" fill="#fff"/><path d="M455 264h55l-8 10h-40Z" fill="#d9573e"/>
+        <!-- arena -->
+        <path d="M0 360 C150 330 450 330 600 352 L600 460 L0 460Z" fill="#f3dcae"/>
+        <path d="M0 395 C200 372 420 380 600 392 L600 460 L0 460Z" fill="#e9cd97"/>
+        <!-- sombra valija -->
+        <ellipse cx="300" cy="420" rx="190" ry="16" fill="#c9a96b" opacity=".7"/>
+        <!-- espejo de arco asomando -->
+        <path d="M330 300 V170 a45 45 0 0 1 90 0 V300Z" fill="#cfe8f0" stroke="#1d1d1d" stroke-width="6"/>
+        <path d="M350 190 l40 -30 M350 215 l55 -42" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+        <!-- lámpara de pie -->
+        <path d="M205 300 V150" stroke="#1d1d1d" stroke-width="6"/>
+        <path d="M205 160 l30 -18" stroke="#1d1d1d" stroke-width="5"/>
+        <path d="M222 128 a20 20 0 0 1 32 22 l-28 -4Z" fill="#1d1d1d"/>
+        <circle cx="246" cy="152" r="7" fill="#ffd77a"/>
+        <path d="M205 205 l-26 -14" stroke="#1d1d1d" stroke-width="5"/>
+        <path d="M160 178 a20 20 0 0 1 32 -6 l-14 22Z" fill="#1d1d1d"/>
+        <!-- perchero escalera -->
+        <g transform="rotate(14 470 300)">
+          <path d="M450 310V150M490 310V150" stroke="#c98d45" stroke-width="9" stroke-linecap="round"/>
+          <path d="M450 180h40M450 220h40M450 260h40" stroke="#b07535" stroke-width="7"/>
+        </g>
+        <!-- silla thonet -->
+        <g transform="translate(112 236) rotate(-12)">
+          <path d="M8 0 C2 30 6 60 12 76" stroke="#7a4524" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <path d="M60 0 C66 30 62 60 56 76" stroke="#7a4524" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <path d="M8 4 C25 -8 45 -8 60 4" stroke="#7a4524" stroke-width="7" fill="none"/>
+          <path d="M22 0v40M34 -2v42M46 0v40" stroke="#8c5530" stroke-width="5"/>
+          <ellipse cx="34" cy="46" rx="34" ry="10" fill="#e8d36a" stroke="#7a4524" stroke-width="4"/>
+        </g>
+        <!-- valija -->
+        <path d="M250 268 v-22 a14 14 0 0 1 14 -14 h72 a14 14 0 0 1 14 14 v22" fill="none" stroke="#2a2a2a" stroke-width="10"/>
+        <rect x="110" y="268" width="380" height="148" rx="22" fill="#ff5a3c"/>
+        <rect x="110" y="268" width="380" height="40" rx="18" fill="#ff7b5f"/>
+        <rect x="110" y="380" width="380" height="36" rx="18" fill="#d9442a"/>
+        <path d="M190 268v148M410 268v148" stroke="#b8331a" stroke-width="10"/>
+        <rect x="282" y="300" width="36" height="18" rx="4" fill="#2a2a2a"/>
+        <!-- etiqueta -->
+        <g transform="rotate(-8 445 330)">
+          <rect x="415" y="318" width="70" height="36" rx="6" fill="#fff6e4" stroke="#2a2a2a" stroke-width="3"/>
+          <text x="450" y="342" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="17" fill="#0f4c6b">BA→SS</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="how" aria-label="Cómo comprar">
+  <div class="wrap">
+    <div><i>1</i><p><b>Elegí</b><span>Mirá el catálogo y las fotos. Los daños están aclarados.</span></p></div>
+    <div><i>2</i><p><b>Escribime por WhatsApp</b><span>Con “Lo quiero” o, si te parece caro, con “Hacé tu oferta”.</span></p></div>
+    <div><i>3</i><p><b>Retirás en Boedo</b><span>El envío o flete corre por cuenta de quien compra.</span></p></div>
+  </div>
+</section>
+
+<section id="catalogo">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Lo que vendo</h2>
+        <p id="resumen"></p>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>¿Dudas o querés ver algo?</h2>
+      <p>WhatsApp <b id="telTxt">11 6010-3212</b> · Retiro en Boedo, CABA · Envío a cargo de quien compra</p>
+    </div>
+    <a class="cta" id="waFoot" href="https://wa.me/5491160103212" target="_blank" rel="noopener">Escribime</a>
+  </div>
+</footer>
+
+<dialog id="visor" aria-label="Foto ampliada">
+  <button class="x" id="vx" aria-label="Cerrar">×</button>
+  <figure><img id="vimg" alt=""><figcaption id="vcap"></figcaption></figure>
+  <button class="arr p" id="vp" aria-label="Foto anterior">‹</button>
+  <button class="arr n" id="vn" aria-label="Foto siguiente">›</button>
+</dialog>
+
+<script src="productos.js"></script>
+<script>
+{
+const WA = "5491160103212";
+const CATS = ["Todo","Muebles","Deco y luz","Tecno y audio","Varios"];
+const ORDEN = {Disponible:0, Reservado:1, Vendido:2};
+const items = Array.isArray(window.PRODUCTOS) ? window.PRODUCTOS : [];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const plata = n => "$" + Number(n).toLocaleString("es-AR");
+const wa = txt => `https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;
+let cat = "Todo", soloDisp = false;
+
+/* días que quedan hasta el 31 de enero de 2027 (fecha local) */
+{
+  const hoy = new Date(); hoy.setHours(0,0,0,0);
+  const fin = new Date(2027, 0, 31);
+  const d = Math.round((fin - hoy) / 864e5);
+  document.getElementById("dias").innerHTML = d > 0 ? `Quedan <b>${d} días</b>` : "";
+}
+
+function chips(){
+  const el = document.getElementById("chips");
+  el.innerHTML = CATS.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join("")
+    + `<label><input type="checkbox" id="soloDisp" ${soloDisp?"checked":""}> Solo disponibles</label>`;
+}
+
+function card(p, i){
+  const fotos = (p.fotos || []).length ? p.fotos : [{src:""}];
+  const est = ORDEN[p.estado] !== undefined ? p.estado : "Disponible";
+  const art = p.art === "la" ? "la" : "el";
+  const quiero = wa(`Hola! Me interesa ${art} ${p.wa || p.nombre} de la venta por mudanza`);
+  const oferta = wa(`Hola! Te ofrezco $___ por ${art} ${p.wa || p.nombre}`);
+  const btns = est === "Vendido"
+    ? `<p class="note">Ya se vendió. ¡Gracias!</p>`
+    : `${est==="Reservado" ? `<p class="note">Está reservado. Escribime y te aviso si se libera.</p>` : ""}
+       <div class="btns">
+         <a class="buy" href="${esc(quiero)}" target="_blank" rel="noopener">Lo quiero</a>
+         <a class="off" href="${esc(oferta)}" target="_blank" rel="noopener">Hacé tu oferta</a>
+       </div>`;
+  return `<article class="card ${est}" id="p-${esc(p.id)}">
+    <div class="gal" data-i="${i}">
+      <div class="track" tabindex="0" aria-label="Fotos de ${esc(p.nombre)}">
+        ${fotos.map((f,k) => `<button type="button" data-k="${k}" aria-label="Ampliar foto ${k+1}">
+          <img src="${esc(f.src)}" alt="${esc(p.nombre)}, foto ${k+1}" loading="${i<2&&k===0?"eager":"lazy"}" decoding="async">
+          ${f.nota ? `<small>${esc(f.nota)}</small>` : ""}</button>`).join("")}
+      </div>
+      <span class="badge ${est}">${est}</span>
+      ${fotos.length>1 ? `<span class="cnt">1/${fotos.length}</span>
+      <button type="button" class="arr p" aria-label="Foto anterior">‹</button>
+      <button type="button" class="arr n" aria-label="Foto siguiente">›</button>` : ""}
+    </div>
+    <div class="body">
+      <span class="cat">${esc(p.cat)}</span>
+      <h3>${esc(p.nombre)}</h3>
+      <div class="price"><strong>${plata(p.precio)}</strong>${est!=="Vendido" ? `<span class="reg">🚨 Alerta de regateo</span>` : ""}</div>
+      <p>${esc(p.desc)}</p>
+      ${p.ojo ? `<p class="ojo"><b>Ojo:</b> ${esc(p.ojo)}</p>` : ""}
+      <dl>
+        ${p.medidas ? `<dt>Medidas</dt><dd>${esc(p.medidas)}</dd>` : ""}
+        <dt>Entrega</dt><dd>Retiro en Boedo – envío a cargo del comprador</dd>
+      </dl>
+      ${btns}
+    </div>
+  </article>`;
+}
+
+function render(){
+  const lista = items.map((p,i) => ({p,i}))
+    .filter(({p}) => (cat==="Todo" || p.cat===cat) && (!soloDisp || p.estado==="Disponible" || !p.estado))
+    .sort((a,b) => (ORDEN[a.p.estado]??0) - (ORDEN[b.p.estado]??0) || a.i - b.i);
+  const g = document.getElementById("grid");
+  g.innerHTML = lista.length ? lista.map(({p,i}) => card(p,i)).join("") : `<p class="empty">No hay artículos en esta categoría.</p>`;
+  const disp = items.filter(p => (p.estado||"Disponible")==="Disponible").length;
+  document.getElementById("resumen").textContent = `${disp} de ${items.length} artículos disponibles · Precios en pesos argentinos`;
+}
+
+/* galería: flechas y contador */
+function mover(gal, dir){
+  const t = gal.querySelector(".track");
+  t.scrollBy({left: dir * t.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+}
+document.addEventListener("scroll", e => {
+  const t = e.target;
+  if (!(t instanceof Element) || !t.classList.contains("track")) return;
+  const c = t.parentElement.querySelector(".cnt");
+  if (c) c.textContent = `${Math.round(t.scrollLeft / t.clientWidth) + 1}/${t.children.length}`;
+}, true);
+
+/* visor ampliado */
+const visor = document.getElementById("visor");
+let vItem = null, vK = 0;
+function verFoto(){
+  const f = vItem.fotos[vK];
+  document.getElementById("vimg").src = f.src;
+  document.getElementById("vimg").alt = `${vItem.nombre}, foto ${vK+1}`;
+  document.getElementById("vcap").textContent = `${vItem.nombre} · ${vK+1}/${vItem.fotos.length}${f.nota ? " · " + f.nota : ""}`;
+}
+function abrir(i, k){
+  vItem = items[i]; vK = k; verFoto();
+  try { visor.showModal(); } catch(e) { visor.setAttribute("open",""); }
+}
+function pasar(d){ if(!vItem) return; vK = (vK + d + vItem.fotos.length) % vItem.fotos.length; verFoto(); }
+function cerrar(){ try { visor.close(); } catch(e) { visor.removeAttribute("open"); } }
+document.getElementById("vx").addEventListener("click", cerrar);
+document.getElementById("vp").addEventListener("click", () => pasar(-1));
+document.getElementById("vn").addEventListener("click", () => pasar(1));
+visor.addEventListener("keydown", e => { if(e.key==="ArrowLeft") pasar(-1); if(e.key==="ArrowRight") pasar(1); });
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.c) { cat = b.dataset.c; chips(); render(); return; }
+  const gal = b.closest(".gal"); if (!gal) return;
+  if (b.classList.contains("p")) return mover(gal, -1);
+  if (b.classList.contains("n")) return mover(gal, 1);
+  if (b.dataset.k !== undefined) abrir(+gal.dataset.i, +b.dataset.k);
+});
+document.addEventListener("change", e => { if (e.target.id === "soloDisp") { soloDisp = e.target.checked; render(); } });
+document.addEventListener("keydown", e => {
+  const t = e.target;
+  if (t.classList && t.classList.contains("track") && (e.key==="ArrowLeft"||e.key==="ArrowRight")) { e.preventDefault(); mover(t.parentElement, e.key==="ArrowLeft"?-1:1); }
+});
+
+const hola = wa("Hola! Vi la página de la venta por mudanza y quería consultarte");
+document.getElementById("waTop").href = hola;
+document.getElementById("waFoot").href = hola;
+
+chips(); render();
+}
+</script>
+</body>
+</html>
