@@ -131,5 +131,13 @@ window.PRODUCTOS = [
     desc: "Essenza Mini negra para cápsulas Original. Funciona perfecto. De regalo va el espumador Aeroccino 3.",
     ojo: "Marcas de uso y rayones. Al Aeroccino le falta el batidor magnético (el repuesto se consigue aparte).",
     fotos: [1,2,3,4,5,6,7].map(n => ({ src: `fotos/nespresso-${n}.jpg` }))
+  },
+  {
+    id: "proyector", nombre: "Proyector portátil Magcubic HY300",
+    art: "el", wa: "proyector Magcubic", cat: "Tecno y audio",
+    precio: 55000, estado: "Disponible",
+    desc: "Proyector compacto blanco con base giratoria de 180°, control remoto y entradas HDMI, USB y auriculares. Funciona perfecto.",
+    ojo: "No incluye el cable de alimentación: usa un cable “tipo 8” (C7) estándar, fácil de conseguir.",
+    fotos: [1,2,3].map(n => ({ src: `fotos/proyector-${n}.jpg` }))
   }
 ];
