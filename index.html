@@ -89,7 +89,7 @@ header nav a.wa{background:var(--wa)}
 .cnt{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:2px 9px;border-radius:999px}
 .badge{position:absolute;top:10px;left:10px;font-size:13px;font-weight:500;letter-spacing:.02em;padding:3px 11px;border-radius:999px;background:var(--ok);color:#fff}
 .badge.Reservado{background:rgba(255,255,255,.92);color:#8a5a00;border:1px solid #e0b45c}
-.badge.Vendido{background:rgba(255,255,255,.92);color:#444;border:1px solid #bbb}
+.badge.Vendido{background:#c0261b;color:#fff;border:1px solid #c0261b}
 .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
 .cat{font-size:13px;color:var(--mute);font-weight:600}
 .card h3{font-size:20px;line-height:1.2;margin:0;font-weight:800}
@@ -109,6 +109,7 @@ dt{font-weight:700;color:var(--ink)}dd{margin:0}
 .card.Vendido .track{filter:grayscale(1);opacity:.7}
 .card.Reservado .track{opacity:.82}
 .btns .wait{grid-column:1/-1;background:#e8a200;color:#1b1300}
+.btns .sold{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font-weight:800;background:#c0261b;color:#fff;cursor:default}
 .card.Reservado .price strong{opacity:.75}
 .card.Vendido h3,.card.Vendido .price strong{text-decoration:line-through;text-decoration-thickness:1px;opacity:.7}
 .empty{padding:40px 0;color:var(--mute)}
@@ -291,7 +292,7 @@ function card(p, i){
   const quiero = wa(`Hola! Me interesa ${art} ${p.wa || p.nombre} de la venta por mudanza`);
   const oferta = wa(`Hola! Te ofrezco $___ por ${art} ${p.wa || p.nombre}`);
   const btns = est === "Vendido"
-    ? `<p class="note">Ya se vendió. ¡Gracias!</p>`
+    ? `<div class="btns"><span class="sold" aria-label="Artículo vendido">Vendido</span></div>`
     : est === "Reservado"
     ? `<div class="btns"><a class="wait" href="${esc(wa(`Hola! Vi que ${art} ${p.wa || p.nombre} está reservad${art==="la"?"a":"o"}. ¿Me avisás si se libera?`))}" target="_blank" rel="noopener">Reservado · avisame si se libera</a></div>`
     : `<div class="btns">
