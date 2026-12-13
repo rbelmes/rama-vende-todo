@@ -58,7 +58,7 @@ window.PRODUCTOS = [
   {
     id: "perchero", nombre: "Perchero escalera de madera maciza",
     art: "el", wa: "perchero escalera", cat: "Muebles",
-    precio: 30000, estado: "Disponible",
+    precio: 30000, estado: "Reservado",
     desc: "Madera maciza tono miel, se apoya en la pared. Tres largueros y travesaños con 8 perchas de tarugo.",
     medidas: "40 ancho × 180 alto cm",
     fotos: [1,2].map(n => ({ src: `fotos/perchero-${n}.jpg` }))
@@ -66,7 +66,7 @@ window.PRODUCTOS = [
   {
     id: "lampara", nombre: "Lámpara de pie con 2 pantallas",
     art: "la", wa: "lámpara de pie", cat: "Deco y luz",
-    precio: 45000, estado: "Disponible",
+    precio: 45000, estado: "Reservado",
     desc: "Negra mate, dos pantallas orientables con articulación cromada, base redonda pesada e interruptor de pie. Incluye las lamparitas globo de filamento vintage.",
     medidas: "155 cm de alto",
     fotos: [1,2,3,4,5,6,7].map(n => ({ src: `fotos/lampara-${n}.jpg` }))
