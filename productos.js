@@ -29,7 +29,7 @@ window.PRODUCTOS = [
   {
     id: "rack", nombre: "Rack bajo estilo nórdico",
     art: "el", wa: "rack nórdico", cat: "Muebles",
-    precio: 55000, estado: "Disponible",
+    precio: 55000, estado: "Reservado",
     desc: "Melamina símil madera gris blanqueada, dos huecos grandes a los costados y módulo central con estante. Patas cónicas. Ideal para TV o equipo de música.",
     medidas: "140 largo × 35 prof. × 55 alto cm",
     fotos: [1,2,3,4,5].map(n => ({ src: `fotos/rack-${n}.jpg` }))
