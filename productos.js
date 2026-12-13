@@ -83,7 +83,7 @@ window.PRODUCTOS = [
   {
     id: "taladro", nombre: "Taladro atornillador inalámbrico Logus 12V",
     art: "el", wa: "taladro Logus", cat: "Varios",
-    precio: 28000, estado: "Disponible",
+    precio: 28000, estado: "Reservado",
     desc: "Batería de litio, embrague de 18 posiciones, mandril sin llave y luz LED. En valija rígida con 6 mechas (2 a 6 mm), 6 puntas, porta puntas, batería y cargador.",
     fotos: [1,2,3,4].map(n => ({ src: `fotos/taladro-${n}.jpg` }))
   },
