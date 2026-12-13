@@ -107,6 +107,12 @@ dt{font-weight:700;color:var(--ink)}dd{margin:0}
 .btns .off{border:2px solid var(--acc-ink);color:var(--acc-ink)}
 .note{font-size:14px;color:var(--mute)}
 .card.Vendido .track{filter:grayscale(1);opacity:.55}
+.card.Reservado .track{opacity:.6}
+.stamp{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.stamp span{font-weight:900;font-stretch:112%;font-size:clamp(28px,7vw,40px);letter-spacing:.02em;padding:6px 22px;border:5px solid currentColor;border-radius:14px;rotate:-10deg;background:rgba(255,255,255,.88)}
+.stamp.Reservado span{color:#b07400}.stamp.Vendido span{color:#c0261b}
+.btns .wait{grid-column:1/-1;background:#e8a200;color:#1b1300}
+.card.Reservado .price strong{opacity:.6}
 .card.Vendido h3,.card.Vendido .price strong{text-decoration:line-through;text-decoration-thickness:2px}
 .empty{padding:40px 0;color:var(--mute)}
 
@@ -290,8 +296,9 @@ function card(p, i){
   const oferta = wa(`Hola! Te ofrezco $___ por ${art} ${p.wa || p.nombre}`);
   const btns = est === "Vendido"
     ? `<p class="note">Ya se vendió. ¡Gracias!</p>`
-    : `${est==="Reservado" ? `<p class="note">Está reservado. Escribime y te aviso si se libera.</p>` : ""}
-       <div class="btns">
+    : est === "Reservado"
+    ? `<div class="btns"><a class="wait" href="${esc(wa(`Hola! Vi que ${art} ${p.wa || p.nombre} está reservad${art==="la"?"a":"o"}. ¿Me avisás si se libera?`))}" target="_blank" rel="noopener">Reservado – avisame si se libera</a></div>`
+    : `<div class="btns">
          <a class="buy" href="${esc(quiero)}" target="_blank" rel="noopener">Lo quiero</a>
          <a class="off" href="${esc(oferta)}" target="_blank" rel="noopener">Hacé tu oferta</a>
        </div>`;
@@ -303,6 +310,7 @@ function card(p, i){
           ${f.nota ? `<small>${esc(f.nota)}</small>` : ""}</button>`).join("")}
       </div>
       <span class="badge ${est}">${est}</span>
+      ${est!=="Disponible" ? `<div class="stamp ${est}"><span>${est.toUpperCase()}</span></div>` : ""}
       ${fotos.length>1 ? `<span class="cnt">1/${fotos.length}</span>
       <button type="button" class="arr p" aria-label="Foto anterior">‹</button>
       <button type="button" class="arr n" aria-label="Foto siguiente">›</button>` : ""}
@@ -310,7 +318,7 @@ function card(p, i){
     <div class="body">
       <span class="cat">${esc(p.cat)}</span>
       <h3>${esc(p.nombre)}</h3>
-      <div class="price"><strong>${plata(p.precio)}</strong>${est!=="Vendido" ? `<span class="reg">🚨 Alerta de regateo</span>` : ""}</div>
+      <div class="price"><strong>${plata(p.precio)}</strong>${est==="Disponible" ? `<span class="reg">🚨 Alerta de regateo</span>` : ""}</div>
       <p>${esc(p.desc)}</p>
       ${p.ojo ? `<p class="ojo"><b>Ojo:</b> ${esc(p.ojo)}</p>` : ""}
       <dl>
