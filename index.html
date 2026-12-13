@@ -262,9 +262,8 @@ dialog .arr{background:#fff}
   <button class="arr n" id="vn" aria-label="Foto siguiente">›</button>
 </dialog>
 
-<script src="productos.js"></script>
 <script>
-{
+function iniciar(){
 const WA = "5491160103212";
 const CATS = ["Todo","Muebles","Deco y luz","Tecno y audio","Varios"];
 const ORDEN = {Disponible:0, Reservado:1, Vendido:2};
@@ -392,6 +391,10 @@ document.getElementById("waFoot").href = hola;
 
 chips(); render();
 }
+</script>
+<script>
+/* productos.js se pide siempre fresco para que los cambios de estado se vean al instante */
+{ const s = document.createElement("script"); s.src = "productos.js?v=" + Date.now(); s.onload = s.onerror = iniciar; document.body.appendChild(s); }
 </script>
 </body>
 </html>
