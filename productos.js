@@ -74,7 +74,7 @@ window.PRODUCTOS = [
   {
     id: "bici", nombre: "Bicicleta MTB Raleigh Mojave 4.5 rodado 26",
     art: "la", wa: "bici Raleigh Mojave", cat: "Varios",
-    precio: 230000, estado: "Disponible",
+    precio: 230000, estado: "Reservado",
     desc: "Cuadro de aluminio, horquilla Suntour XCT, cambios Shimano 3×8 (24 velocidades), frenos V-brake y asiento de gel. Incluye luces delantera y trasera y candado de cable.",
     ojo: "Uso visible: calcos gastadas y algo de suciedad.",
     medidas: "Rodado 26 (cubiertas 26 × 1.95)",
