@@ -37,7 +37,7 @@ window.PRODUCTOS = [
   {
     id: "audio", nombre: "Centro musical vintage Benytone + parlantes + vinilos",
     art: "el", wa: "centro musical Benytone con parlantes y vinilos", cat: "Tecno y audio",
-    precio: 110000, estado: "Disponible",
+    precio: 110000, estado: "Reservado",
     desc: "Benytone M5132S: radio SW/MW/FM, bandeja giradiscos 33/45 con tapa acrílica, cassettera y entradas de micrófono y auriculares. Funciona. Van juntos los dos parlantes de 2 vías y los vinilos (Julio Iglesias, Franck Pourcel, bouzoukis y más).",
     ojo: "Un parlante tiene el woofer roto y el otro la rejilla rota.",
     medidas: "Consola 52 × 36 × 15 cm · Parlantes 30 ancho × 20 prof. × 52 alto cm c/u",
