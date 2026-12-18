@@ -49,7 +49,7 @@ window.PRODUCTOS = [
   {
     id: "espejo-arco", nombre: "Espejo de pie con forma de arco",
     art: "el", wa: "espejo de pie de arco", cat: "Deco y luz",
-    precio: 90000, estado: "Disponible",
+    precio: 90000, estado: "Reservado",
     desc: "Espejo grande de cuerpo entero, marco metálico fino negro. Se apoya en la pared.",
     ojo: "Leves marcas de uso en el marco.",
     medidas: "90 ancho × 180 alto cm",
@@ -114,7 +114,7 @@ window.PRODUCTOS = [
   {
     id: "alacena", nombre: "Alacena alta blanca con portacopas",
     art: "la", wa: "alacena blanca", cat: "Muebles",
-    precio: 70000, estado: "Disponible",
+    precio: 70000, estado: "Reservado",
     desc: "Madera pintada blanca. Dos estantes abiertos, 4 soportes para copas colgantes y abajo un compartimento con puerta y estante interno.",
     ojo: "Desgaste leve en bordes y en el canto de la puerta. La vajilla no está incluida.",
     medidas: "60 ancho × 35 prof. × 180 alto cm",
