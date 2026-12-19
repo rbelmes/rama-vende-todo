@@ -29,7 +29,7 @@ window.PRODUCTOS = [
   {
     id: "rack", nombre: "Rack bajo estilo nórdico",
     art: "el", wa: "rack nórdico", cat: "Muebles",
-    precio: 55000, estado: "Reservado",
+    precio: 55000, estado: "Vendido",
     desc: "Melamina símil madera gris blanqueada, dos huecos grandes a los costados y módulo central con estante. Patas cónicas. Ideal para TV o equipo de música.",
     medidas: "140 largo × 35 prof. × 55 alto cm",
     fotos: [1,2,3,4,5].map(n => ({ src: `fotos/rack-${n}.jpg` }))
@@ -83,7 +83,7 @@ window.PRODUCTOS = [
   {
     id: "taladro", nombre: "Taladro atornillador inalámbrico Logus 12V",
     art: "el", wa: "taladro Logus", cat: "Varios",
-    precio: 28000, estado: "Reservado",
+    precio: 28000, estado: "Vendido",
     desc: "Batería de litio, embrague de 18 posiciones, mandril sin llave y luz LED. En valija rígida con 6 mechas (2 a 6 mm), 6 puntas, porta puntas, batería y cargador.",
     fotos: [1,2,3,4].map(n => ({ src: `fotos/taladro-${n}.jpg` }))
   },
