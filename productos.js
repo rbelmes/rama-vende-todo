@@ -7,7 +7,9 @@
      art     "el" o "la": se usa en el mensaje de WhatsApp ("Me interesa el ...")
      wa      cómo se nombra el artículo en el mensaje de WhatsApp
      cat     "Muebles" | "Deco y luz" | "Tecno y audio" | "Varios"
-     precio  número en pesos, sin puntos (ej. 55000)
+     precio  número sin puntos (ej. 55000)
+     moneda  (opcional) "USD" para dólares; si no está, son pesos
+     entrega (opcional) texto de entrega propio
      estado  "Disponible" | "Reservado" | "Vendido"
      desc    descripción breve
      ojo     (opcional) aclaraciones honestas: daños, faltantes, "como está"
@@ -17,6 +19,15 @@
    poné las fotos nuevas en la carpeta fotos/.
    ========================================================================== */
 window.PRODUCTOS = [
+  {
+    id: "auto", nombre: "Chevrolet Cruze LT 1.8 Hatchback 5P 2013",
+    art: "el", wa: "Chevrolet Cruze", cat: "Varios",
+    precio: 8900, moneda: "USD", estado: "Disponible",
+    desc: "80.600 km reales. Segundo dueño, siempre con nafta Shell V-Power y todos los services hechos con comprobantes (el último a los 80.132 km).\nMantenimiento: distribución cambiada a los 60.000 km, bujías nuevas y 4 Pirelli Scorpion con muy pocos km.\nEquipamiento: motor Ecotec 1.8 de 141 CV, caja manual, pantalla táctil con cámara de retroceso, computadora de abordo, climatizador automático, llantas de aleación negras, limpialuneta y alerón trasero.\nPapeles al día, VTV, listo para transferir. Podés traer tu mecánico para revisarlo.",
+    ojo: "Tiene dos detalles de chapa (guardabarros delantero izquierdo y zona trasera derecha) que se entregan reparados y pintados por chapista.",
+    entrega: "Se ve y se entrega en Boedo",
+    fotos: Array.from({length: 17}, (_, i) => ({ src: `fotos/auto-${i+1}.jpg` }))
+  },
   {
     id: "escritorio", nombre: "Escritorio antiguo tipo cilindro + silla de esterilla",
     art: "el", wa: "escritorio antiguo con silla", cat: "Muebles",

@@ -97,6 +97,7 @@ header nav a.wa{background:var(--wa)}
 .price strong{font-size:30px;font-weight:900;font-stretch:110%;line-height:1}
 .reg{font-size:13px;font-weight:700;color:var(--acc-ink);border:1.5px solid currentColor;border-radius:999px;padding:3px 10px}
 .card p{margin:0}
+.desc{white-space:pre-line}
 .ojo{font-size:15px;background:light-dark(#fff3ef,#2b1f1d);border-radius:10px;padding:8px 12px}
 .ojo b{color:var(--acc-ink)}
 dl{margin:0;font-size:15px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;color:var(--mute)}
@@ -267,7 +268,7 @@ const CATS = ["Todo","Muebles","Deco y luz","Tecno y audio","Varios"];
 const ORDEN = {Disponible:0, Reservado:1, Vendido:2};
 const items = Array.isArray(window.PRODUCTOS) ? window.PRODUCTOS : [];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const plata = n => "$" + Number(n).toLocaleString("es-AR");
+const plata = (n, m) => (m === "USD" ? "US$" : "$") + Number(n).toLocaleString("es-AR");
 const wa = txt => `https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;
 let cat = "Todo", soloDisp = false;
 
@@ -290,7 +291,7 @@ function card(p, i){
   const est = ORDEN[p.estado] !== undefined ? p.estado : "Disponible";
   const art = p.art === "la" ? "la" : "el";
   const quiero = wa(`Hola! Me interesa ${art} ${p.wa || p.nombre} de la venta por mudanza`);
-  const oferta = wa(`Hola! Te ofrezco $___ por ${art} ${p.wa || p.nombre}`);
+  const oferta = wa(`Hola! Te ofrezco ${p.moneda==="USD"?"US$":"$"}___ por ${art} ${p.wa || p.nombre}`);
   const btns = est === "Vendido"
     ? `<div class="btns"><span class="sold" aria-label="Artículo vendido">Vendido</span></div>`
     : est === "Reservado"
@@ -314,12 +315,12 @@ function card(p, i){
     <div class="body">
       <span class="cat">${esc(p.cat)}</span>
       <h3>${esc(p.nombre)}</h3>
-      <div class="price"><strong>${plata(p.precio)}</strong>${est==="Disponible" ? `<span class="reg">🚨 Alerta de regateo</span>` : ""}</div>
-      <p>${esc(p.desc)}</p>
+      <div class="price"><strong>${plata(p.precio, p.moneda)}</strong>${est==="Disponible" ? `<span class="reg">🚨 Alerta de regateo</span>` : ""}</div>
+      <p class="desc">${esc(p.desc)}</p>
       ${p.ojo ? `<p class="ojo"><b>Ojo:</b> ${esc(p.ojo)}</p>` : ""}
       <dl>
         ${p.medidas ? `<dt>Medidas</dt><dd>${esc(p.medidas)}</dd>` : ""}
-        <dt>Entrega</dt><dd>Retiro en Boedo – envío a cargo del comprador</dd>
+        <dt>Entrega</dt><dd>${esc(p.entrega || "Retiro en Boedo – envío a cargo del comprador")}</dd>
       </dl>
       ${btns}
     </div>
@@ -333,7 +334,7 @@ function render(){
   const g = document.getElementById("grid");
   g.innerHTML = lista.length ? lista.map(({p,i}) => card(p,i)).join("") : `<p class="empty">No hay artículos en esta categoría.</p>`;
   const disp = items.filter(p => (p.estado||"Disponible")==="Disponible").length;
-  document.getElementById("resumen").textContent = `${disp} de ${items.length} artículos disponibles · Precios en pesos argentinos`;
+  document.getElementById("resumen").textContent = `${disp} de ${items.length} artículos disponibles · Precios en pesos (el auto, en dólares)`;
 }
 
 /* galería: flechas y contador */
