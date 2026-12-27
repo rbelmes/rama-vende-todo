@@ -29,6 +29,35 @@ window.PRODUCTOS = [
     fotos: Array.from({length: 17}, (_, i) => ({ src: `fotos/auto-${i+1}.jpg` }))
   },
   {
+    id: "mueble-tv", nombre: "Mueble de TV completo, 3 módulos",
+    art: "el", wa: "mueble de TV de 3 módulos", cat: "Muebles",
+    precio: 320000, estado: "Disponible",
+    desc: "Enchapado en madera color wengue con frentes blancos laqueados. Se vende todo junto:\n• Mueble bajo: 3 cajones, 4 espacios y pasacables.\n• Panel de pared con estante, con hueco para el soporte de la tele.\n• Torre con puerta y 2 estantes adentro.\nUsado y muy bien cuidado.",
+    ojo: "Algunas saltaduras chicas en los cantos y rayas finas (se ven en las fotos). No incluye CDs, tele ni soporte. Desmontaje y flete a cargo del comprador.",
+    medidas: "Mueble bajo 182 × 54 × 61 alto cm · Panel 180 × 110 alto cm (estante de 25,5 cm de prof.) · Torre 30 × 33 × 100 alto cm",
+    entrega: "Retiro en Boedo – desmontaje y flete a cargo del comprador",
+    fotos: Array.from({length: 9}, (_, i) => ({ src: `fotos/mueble-tv-${i+1}.jpg` }))
+  },
+  {
+    id: "espejo-vintage", nombre: "Espejo de pie vintage, marco de madera blanca",
+    art: "el", wa: "espejo vintage de madera blanca", cat: "Deco y luz",
+    precio: 65000, estado: "Disponible",
+    desc: "Tipo escalera, se apoya en la pared. Pintura gastada estilo campo.",
+    ojo: "Marcas de uso en el marco (se ven en las fotos). El vidrio tiene una sola rayita muy chiquita.",
+    medidas: "180 alto × 53 ancho × 5 prof. cm · Espejo de 120 cm de alto",
+    fotos: Array.from({length: 7}, (_, i) => ({ src: `fotos/espejo-vintage-${i+1}.jpg` }))
+  },
+  {
+    id: "mesa", nombre: "Mesa de comedor extensible de vidrio templado",
+    art: "la", wa: "mesa extensible de vidrio", cat: "Muebles",
+    precio: 350000, estado: "Disponible",
+    desc: "Vidrio templado y patas cromadas. Se agranda en segundos: las dos alas giran desde abajo y suman lugar para 2 personas más.",
+    ojo: "Usada, con marcas leves en el cromado de las patas. No incluye sillas.",
+    medidas: "Cerrada 130 × 85 cm · Abierta 180 × 85 cm · 80 cm de alto",
+    entrega: "Retiro en Boedo – flete a cargo del comprador",
+    fotos: Array.from({length: 8}, (_, i) => ({ src: `fotos/mesa-${i+1}.jpg` }))
+  },
+  {
     id: "escritorio", nombre: "Escritorio antiguo tipo cilindro + silla de esterilla",
     art: "el", wa: "escritorio antiguo con silla", cat: "Muebles",
     precio: 380000, estado: "Disponible",
