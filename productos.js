@@ -23,7 +23,7 @@ window.PRODUCTOS = [
     id: "auto", nombre: "Chevrolet Cruze LT 1.8 Hatchback 5P 2013",
     art: "el", wa: "Chevrolet Cruze", cat: "Varios",
     precio: 8500, moneda: "USD", estado: "Disponible",
-    desc: "80.600 km reales. Segundo dueño, siempre con nafta Shell V-Power y todos los services hechos con comprobantes (el último a los 80.132 km).\nMantenimiento: distribución cambiada a los 60.000 km, bujías nuevas y 4 Pirelli Scorpion con muy pocos km.\nEquipamiento: motor Ecotec 1.8 de 141 CV, caja manual, pantalla táctil con cámara de retroceso, computadora de abordo, climatizador automático, llantas de aleación negras, limpialuneta y alerón trasero.\nPapeles al día, VTV, listo para transferir. Podés traer tu mecánico para revisarlo.",
+    desc: "80.600 km reales. Segundo dueño, siempre con nafta Shell V-Power y todos los services hechos con comprobantes (el último a los 80.132 km).\nMantenimiento: distribución cambiada a los 60.000 km, bujías nuevas y 4 Pirelli Scorpion con muy pocos km.\nEquipamiento: motor Ecotec 1.8 de 141 CV, caja manual, pantalla táctil con cámara de retroceso, computadora de abordo, climatizador automático, llantas de aleación negras, limpialuneta y alerón trasero.\nPapeles al día, VTV, listo para transferir. Podés traer tu mecánico para revisarlo.\nTengo informe de inspección que corrobora su estado. Precio negociable.",
     ojo: "Mecánicamente al día. Solo le quedan dos detalles de chapa y pintura, en el guardabarros delantero izquierdo y en la zona trasera derecha, ya contemplados en el precio.",
     entrega: "Se ve y se entrega en Boedo",
     fotos: Array.from({length: 17}, (_, i) => ({ src: `fotos/auto-${i+1}.jpg` }))
