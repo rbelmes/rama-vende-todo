@@ -60,7 +60,7 @@ window.PRODUCTOS = [
   {
     id: "escritorio", nombre: "Escritorio antiguo tipo cilindro + silla de esterilla",
     art: "el", wa: "escritorio antiguo con silla", cat: "Muebles",
-    precio: 380000, estado: "Disponible",
+    precio: 380000, estado: "Vendido",
     desc: "Escritorio de madera tipo cilindro (roll-top) con 9 cajoncitos, cajón con llave, tiradores metálicos y estante abajo. Va en combo con la silla de madera curvada estilo Thonet, respaldo con balaustres torneados y asiento de esterilla.",
     ojo: "Mueble antiguo: tiene las marcas de uso propias de los años.",
     medidas: "Escritorio 91 ancho × 61 prof. × 105 alto cm · Silla 68 cm de alto",
