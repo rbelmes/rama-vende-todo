@@ -31,7 +31,7 @@ window.PRODUCTOS = [
   {
     id: "mueble-tv", nombre: "Mueble de TV completo, 3 módulos",
     art: "el", wa: "mueble de TV de 3 módulos", cat: "Muebles",
-    precio: 320000, estado: "Disponible",
+    precio: 300000, estado: "Disponible",
     desc: "Enchapado en madera color wengue con frentes blancos laqueados. Se vende todo junto:\n• Mueble bajo: 3 cajones, 4 espacios y pasacables.\n• Panel de pared con estante, con hueco para el soporte de la tele.\n• Torre con puerta y 2 estantes adentro.\nUsado y muy bien cuidado.",
     ojo: "Algunas saltaduras chicas en los cantos y rayas finas (se ven en las fotos). No incluye CDs, tele ni soporte. Desmontaje y flete a cargo del comprador.",
     medidas: "Mueble bajo 182 × 54 × 61 alto cm · Panel 180 × 110 alto cm (estante de 25,5 cm de prof.) · Torre 30 × 33 × 100 alto cm",
