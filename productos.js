@@ -51,8 +51,8 @@ window.PRODUCTOS = [
     id: "mesa", nombre: "Mesa de comedor extensible de vidrio templado",
     art: "la", wa: "mesa extensible de vidrio", cat: "Muebles",
     precio: 350000, estado: "Disponible",
-    desc: "Vidrio templado y patas cromadas. Se agranda en segundos: las dos alas giran desde abajo y suman lugar para 2 personas más.",
-    ojo: "Usada, con marcas leves en el cromado de las patas. No incluye sillas.",
+    desc: "Vidrio templado y patas cromadas. Extensible: las dos alas giran desde abajo y suman lugar para 2 personas más.",
+    ojo: "El sistema de extensión no funciona del todo bien: al poner las alas al nivel de la mesa no traban bien y no quedan del todo fijas, así que hay que arreglarlo. Usada, con marcas leves en el cromado de las patas. No incluye sillas.",
     medidas: "Cerrada 130 × 85 cm · Abierta 180 × 85 cm · 80 cm de alto",
     entrega: "Retiro en Boedo – flete a cargo del comprador",
     fotos: Array.from({length: 8}, (_, i) => ({ src: `fotos/mesa-${i+1}.jpg` }))
