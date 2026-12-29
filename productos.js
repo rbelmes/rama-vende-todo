@@ -130,7 +130,7 @@ window.PRODUCTOS = [
   {
     id: "echo", nombre: "Amazon Echo Dot 3ª generación",
     art: "el", wa: "Echo Dot", cat: "Tecno y audio",
-    precio: 25000, estado: "Disponible",
+    precio: 25000, estado: "Reservado",
     desc: "Parlante inteligente con Alexa, gris oscuro. Incluye fuente. Se entrega restablecido de fábrica.",
     ojo: "Rayones leves arriba.",
     fotos: [1,2].map(n => ({ src: `fotos/echo-${n}.jpg` }))
